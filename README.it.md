@@ -4,6 +4,8 @@
 
 Crea un **booklet a 8 pagine su un singolo foglio A4** (mini-zine a un solo taglio) a partire dalle tue foto, con un **bordo bianco identico su tutte le pagine** che tiene conto dell'area di stampa reale della stampante.
 
+![Booklet preview](booklet8.png)
+
 L'output è un PDF A4 orizzontale pronto da stampare, da piegare e tagliare una volta sola.
 
 ---
