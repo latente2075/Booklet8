@@ -4,6 +4,8 @@
 
 Builds an **8-page booklet on a single A4 sheet** (the one-cut mini-zine) from your photos, with an **identical white border on every page** that accounts for your printer's real printable area.
 
+![Booklet preview](booklet8.png)
+
 The output is a landscape A4 PDF, ready to print, fold and cut once.
 
 ---
